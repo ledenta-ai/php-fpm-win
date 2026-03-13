@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\fastcgi.cpp" />
+    <ClCompile Include="src\config.cpp" />
+    <ClCompile Include="src\connection-handler.cpp" />
+    <ClCompile Include="src\php-runner.cpp" />
+    <ClCompile Include="src\process-pool.cpp" />
+    <ClCompile Include="src\server.cpp" />
+    <ClCompile Include="src\service.cpp" />
+    <ClCompile Include="src\status-server.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\fastcgi.h" />
+    <ClInclude Include="src\config.h" />
+    <ClInclude Include="src\logger.h" />
+    <ClInclude Include="src\connection-handler.h" />
+    <ClInclude Include="src\php-runner.h" />
+    <ClInclude Include="src\process-pool.h" />
+    <ClInclude Include="src\server.h" />
+    <ClInclude Include="src\service.h" />
+    <ClInclude Include="src\status-server.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="php-fpm.conf" />
+    <None Include="README.md" />
+  </ItemGroup>
+</Project>
